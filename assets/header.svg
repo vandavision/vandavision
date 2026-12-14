@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="880" height="226" role="img" aria-label="VandaVision - Senior Full-Stack Engineer (Backend &amp; Infrastructure)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="880" height="226" role="img" aria-label="VandaVision - Senior Full-Stack Engineer">
   <defs>
     <linearGradient id="hdr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090608" />
@@ -69,17 +69,17 @@
   <g transform="translate(142, 54)">
     <text x="0" y="0" fill="#F87171" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.1">@vandavision  •  vandavision.ir</text>
     <text x="0" y="40" fill="url(#hdr-title)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.3">VandaVision</text>
-    <text x="0" y="68" fill="#E4D8DC" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Senior Full-Stack Engineer (Backend &amp; Infrastructure)</text>
-    <text x="0" y="92" fill="#A8949B" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13">Distributed Backend Systems  •  Modern Web Architecture  •  Self-Hosted DevOps</text>
+    <text x="0" y="68" fill="#E4D8DC" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Senior Full-Stack Engineer</text>
+    <text x="0" y="92" fill="#A8949B" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13">Building Software. Owning Systems. Engineering for the Long Term.</text>
   </g>
 
-  <g transform="translate(664, 38)">
-    <rect x="0" y="0" width="180" height="28" rx="14" fill="#191015" stroke="#331A22" stroke-width="1" />
+  <g transform="translate(656, 38)">
+    <rect x="0" y="0" width="188" height="28" rx="14" fill="#191015" stroke="#331A22" stroke-width="1" />
     <circle cx="15" cy="14" r="3.5" fill="#EF4444" />
-    <text x="27" y="18" fill="#E4D8DC" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">END-TO-END SYSTEMS</text>
+    <text x="27" y="18" fill="#E4D8DC" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">FULL-STACK &amp; SYSTEMS</text>
   </g>
 
   <line x1="36" y1="170" x2="844" y2="170" stroke="#241218" stroke-width="1" />
 
-  <text x="36" y="198" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="12" letter-spacing="0.3">Django  •  PostgreSQL  •  Redis  •  Celery  •  TypeScript  •  Next.js  •  Docker  •  Nginx</text>
+  <text x="36" y="198" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="0.3">Full-Stack Engineering  •  Web Platforms  •  System Architecture  •  Infrastructure &amp; Delivery</text>
 </svg>

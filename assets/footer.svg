@@ -9,7 +9,7 @@
 
   <rect x="1" y="1" width="878" height="52" rx="10" fill="#0F0A0D" stroke="#331A22" stroke-width="1" />
   <rect x="260" y="1" width="360" height="2" fill="url(#ftr-accent)" />
-  <line x1="24" y1="27" x2="195" y2="27" stroke="#241218" stroke-width="1" />
-  <line x1="685" y1="27" x2="856" y2="27" stroke="#241218" stroke-width="1" />
-  <text x="440" y="31" text-anchor="middle" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="1.4">VANDAVISION  •  vandavision.ir  •  CLEAN ARCHITECTURE</text>
+  <line x1="24" y1="27" x2="185" y2="27" stroke="#241218" stroke-width="1" />
+  <line x1="695" y1="27" x2="856" y2="27" stroke="#241218" stroke-width="1" />
+  <text x="440" y="31" text-anchor="middle" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="1.4">VANDAVISION  •  vandavision.ir  •  SOFTWARE ENGINEERING</text>
 </svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-label="VandaVision - Full-Stack &amp; Infrastructure Engineer">
+  <defs>
+    <linearGradient id="hdr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C10" />
+      <stop offset="60%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+
+    <radialGradient id="hdr-glow" cx="10%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="hdr-topline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#A5D6FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#262C36" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="hdr-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#262C36" fill-opacity="0.7" />
+    </pattern>
+
+    <clipPath id="hdr-clip">
+      <rect x="1" y="1" width="1198" height="254" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hdr-clip)">
+    <rect x="1" y="1" width="1198" height="254" rx="14" fill="url(#hdr-bg)" />
+    <rect x="1" y="1" width="1198" height="254" rx="14" fill="url(#hdr-dots)" />
+    <rect x="1" y="1" width="1198" height="254" rx="14" fill="url(#hdr-glow)" />
+    <rect x="0" y="1" width="1200" height="2.5" fill="url(#hdr-topline)" />
+  </g>
+
+  <rect x="1" y="1" width="1198" height="254" rx="14" fill="none" stroke="#262C36" stroke-width="1.2" />
+
+  <g transform="translate(52, 54)">
+    <rect x="0" y="0" width="84" height="84" rx="16" fill="#161B22" stroke="#262C36" stroke-width="1.4" />
+    <path d="M 22 25 L 42 61 L 62 25" fill="none" stroke="#F0F6FC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="42,20 48,29 42,38 36,29" fill="#58A6FF" />
+  </g>
+
+  <g transform="translate(166, 72)">
+    <text x="0" y="0" fill="#58A6FF" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4">@vandavision  •  vandavision.ir</text>
+    <text x="0" y="44" fill="#F0F6FC" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.4">VandaVision</text>
+    <text x="0" y="76" fill="#C9D1D9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" font-weight="500">Full-Stack &amp; Infrastructure Engineer</text>
+    <text x="0" y="102" fill="#8B949E" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5">Backend Architecture • Modern Web Platforms • Self-Hosted DevOps</text>
+  </g>
+
+  <line x1="52" y1="202" x2="1148" y2="202" stroke="#1F242D" stroke-width="1" />
+
+  <text x="52" y="230" fill="#6E7681" font-family="'Fira Code', Consolas, monospace" font-size="12" letter-spacing="0.4">Django  •  PostgreSQL  •  Redis  •  Celery  •  TypeScript  •  Next.js  •  Docker  •  Nginx</text>
+
+  <g transform="translate(972, 54)">
+    <rect x="0" y="0" width="176" height="30" rx="15" fill="#161B22" stroke="#262C36" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#3FB950" />
+    <text x="29" y="19" fill="#C9D1D9" font-family="'Fira Code', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">PRODUCTION READY</text>
+  </g>
+</svg>

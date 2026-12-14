@@ -1,0 +1,10 @@
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Generator Script & Temporary Files
+Build-GitHubProfile.ps1
+*.tmp
+*.bak

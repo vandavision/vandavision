@@ -1,130 +1,167 @@
-# Who am I? #
-<div>
-<br/>
+<!-- Bespoke Architectural Header -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Vision+was+dismantled;his+artificial+skin+was+turned+white;and+he;lost;the+ability+to+feel+emotions.;"></a>
+  <a href="https://vandavision.ir">
+    <img src="./assets/header.svg" width="100%" alt="VandaVision - Full-Stack & Infrastructure Engineer" />
+  </a>
 </p>
-</div>
 
+<!-- Direct Links -->
+<p align="center">
+  <a href="https://vandavision.ir">
+    <img src="https://img.shields.io/badge/Website-vandavision.ir-161B22?style=flat-square&logo=vercel&logoColor=58A6FF" alt="Website" />
+  </a>
+  <a href="https://t.me/vanda_vision">
+    <img src="https://img.shields.io/badge/Telegram-%40vanda__vision-161B22?style=flat-square&logo=telegram&logoColor=58A6FF" alt="Telegram" />
+  </a>
+  <a href="mailto:vanda.vision@aol.com">
+    <img src="https://img.shields.io/badge/Email-vanda.vision%40aol.com-161B22?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email" />
+  </a>
+</p>
 
-# Main Skills #
+I design, build, and operate web systems end to end — from PostgreSQL data modeling, concurrency-safe Django services, and asynchronous workers to TypeScript/Next.js interfaces and self-hosted Linux infrastructure.
 
+Most of my production work lives in private client repositories covering commerce, education platforms, and deployment tooling. This profile documents the architecture patterns, infrastructure standards, and public systems I maintain.
 
-<a href="https://reactnative.dev/docs/getting-started"><img src="./assets/react-native.svg" alt="react-native" height="100" title="React-Native documentation"></a>
-<a href="https://kotlinlang.org/docs/home.html"><img src="./assets/kotlin-original.svg" alt="kotlin" height="100" title="Kotlin documentation"></a>
-<a href="https://legacy.reactjs.org/docs/getting-started.html"><img src="./assets/react.svg" alt="react" height="100" title="React documentation"></a>
-<a href="https://docs.oracle.com/en/java/"><img src="./assets/java-original.svg" alt="java" height="100" title="Java documentation"></a>
-<a href="https://docs.python.org/3/library/index.html"><img src="./assets/python-original.svg" alt="python" height="100" title="Python documentation"></a>
+<br />
 
-# 💻 My favorite tools and technologies
-<div style="display: flex; align-items: flex-start; align: center">
-<table align="center">
+<!-- Section 01: Selected Production Systems -->
+<p align="center">
+  <img src="./assets/divider-systems.svg" width="100%" alt="Selected Production Systems" />
+</p>
+
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+    <td align="center" width="50%">
+      <a href="https://vandavision.ir">
+        <img src="./assets/project-portfolio.svg" width="100%" alt="VandaVision Platform" />
       </a>
-      <br>Python
     </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
-      <br>Docker
+    <td align="center" width="50%">
+      <a href="https://github.com/vandavision?tab=repositories">
+        <img src="./assets/project-prodkit.svg" width="100%" alt="Prod-Kit Deployment Suite" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
-      <br>TypeScript
+    <td align="center" width="50%">
+      <a href="https://github.com/vandavision?tab=repositories">
+        <img src="./assets/project-commerce.svg" width="100%" alt="Commerce & EdTech Platforms" />
+      </a>
     </td>
-  <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C#
+    <td align="center" width="50%">
+      <a href="https://github.com/vandavision?tab=repositories">
+        <img src="./assets/project-infra.svg" width="100%" alt="Self-Hosted Edge Infrastructure" />
+      </a>
     </td>
-  <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
-      <br>Django
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
-      <br>Github
-    </td>
-    <td align="center" width="96"> 
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-
   </tr>
- <tr>
-    <td align="center"  width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="48" height="48" alt="bootstrap" />
-      <br>REST API
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-      <br>MongoDB
-    </td>
-      </td>
-        <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VsCode" />
-      <br>VsCode
-    </td>
-              <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" alt="MySQL" />
-      <br>GraphQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br>PostgreSQL
-    </td>
- </tr>
 </table>
-<br><br>
 
+<br />
 
-</div>
-
-
+<!-- Section 02: Engineering Approach -->
 <p align="center">
-
-<a href="https://github.com/vandavision?tab=repositories"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=vandavision&theme=gotham&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"  width="48%" alt="@Vision's github-readme-stats"/></a>
-<a href="https://github.com/vandavision?tab=stars"><img src="https://github-readme-streak-stats.herokuapp.com?user=vandavision&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"  width="48%" alt="@Vision's github-readme-streak-stats"/></a>
-
+  <img src="./assets/divider-approach.svg" width="100%" alt="Engineering Approach" />
 </p>
 
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Backend &amp; Data Integrity</h4>
+      Relational schema design in PostgreSQL, atomic transactions, race-condition auditing, zero-downtime migrations, and idempotent Celery background jobs.
+    </td>
+    <td width="33%" valign="top">
+      <h4>Web &amp; Discoverability</h4>
+      Modular React, Next.js, and Vite frontends with strict TypeScript, theme consistency, Core Web Vitals optimization, and structured SEO, AEO, and GEO pipelines.
+    </td>
+    <td width="33%" valign="top">
+      <h4>Infrastructure &amp; Delivery</h4>
+      Reproducible Docker Compose stacks on Ubuntu LTS, tuned Nginx reverse proxies, automated Certbot TLS, Cloudflare edge routing, and GitHub Actions CI/CD.
+    </td>
+  </tr>
+</table>
 
-<a href="https://rextester.com/l/python3_online_compiler"><img src="./assets/colored.png"  width="100%" alt="python3_online_compiler"/></a>
+<br />
 
-
+<!-- Section 03: Production Stack -->
 <p align="center">
-<a href="https://gist.github.com/vandavision"><img src="https://profile-counter.glitch.me/{vandavision}/count.svg" alt="vandavision :: Visitor's Count" /></a>
+  <img src="./assets/divider-stack.svg" width="100%" alt="Production Stack" />
 </p>
 
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="e" style="max-width: 100%;">
+<table align="center" width="100%">
+  <tr>
+    <td width="26%"><b>Backend &amp; Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
+      <img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=58A6FF" alt="Django" />
+      <img src="https://img.shields.io/badge/Django%20REST-161B22?style=flat-square&logo=django&logoColor=58A6FF" alt="Django REST" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=58A6FF" alt="Redis" />
+      <img src="https://img.shields.io/badge/Celery-161B22?style=flat-square&logo=celery&logoColor=58A6FF" alt="Celery" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%"><b>Frontend &amp; Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=58A6FF" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=58A6FF" alt="Vite" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=58A6FF" alt="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%"><b>Infrastructure &amp; CI/CD</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=58A6FF" alt="Docker" />
+      <img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=58A6FF" alt="Nginx" />
+      <img src="https://img.shields.io/badge/Ubuntu%20LTS-161B22?style=flat-square&logo=ubuntu&logoColor=58A6FF" alt="Ubuntu LTS" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Cloudflare-161B22?style=flat-square&logo=cloudflare&logoColor=58A6FF" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=58A6FF" alt="Vercel" />
+    </td>
+  </tr>
+  <tr>
+    <td width="26%"><b>Automation &amp; Tooling</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square" alt="PowerShell" />
+      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF" alt="Git" />
+      <img src="https://img.shields.io/badge/Certbot-161B22?style=flat-square&logo=letsencrypt&logoColor=58A6FF" alt="Certbot" />
+      <img src="https://img.shields.io/badge/OpenSCAD-161B22?style=flat-square&logo=openscad&logoColor=58A6FF" alt="OpenSCAD" />
+    </td>
+  </tr>
+</table>
 
+<br />
 
-# Reach out to me #
-<a href="mailto:vanda.vision@aol.com"><img src="./assets/gmail.png" alt="Gmail" height="50" title="Send mail"></a>
-<a href="https://t.me/vanda_vision"><img src="./assets/telegram.webp" alt="Telegram" height="50" title="Send message"></a>
+<!-- Section 04: Current Focus -->
+<p align="center">
+  <img src="./assets/divider-focus.svg" width="100%" alt="Current Focus" />
+</p>
+
+- **Backend hardening:** Auditing production Django services for security boundaries, migration safety, and race-condition edge cases.
+- **Deployment automation:** Expanding **Prod-Kit**, a modular PowerShell scaffolding suite for standardized Django, frontend, Nginx, and Docker Compose delivery.
+- **Search &amp; AI discoverability:** Automating sitemap.xml, structured schema, and llms.txt generation inside frontend CI/CD pipelines.
+- **Hardware lab:** Designing parametric mechanical enclosures and fixtures in **OpenSCAD** for 3D fabrication.
+
+<br />
+
+<!-- GitHub Activity -->
+<p align="center">
+  <img src="./assets/divider-telemetry.svg" width="100%" alt="GitHub Activity" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/vandavision?tab=repositories">
+    <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=vandavision&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;icon_color=58A6FF&amp;text_color=C9D1D9&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/vandavision?tab=repositories">
+    <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=vandavision&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Top Languages" />
+  </a>
+</p>
+
+<br />
+
+<!-- Footer -->
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="VandaVision Footer" />
+</p>

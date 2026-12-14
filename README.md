@@ -18,36 +18,30 @@
   </a>
 </p>
 
-### Building Software. Owning Systems. Engineering for the Long Term.
+I'm Parsa (`@vandavision`), a full-stack engineer working across backend systems, web applications, and production infrastructure.
 
-I am a **Senior Full-Stack Engineer** with a strong focus on building, evolving, and maintaining production software. I approach engineering with a broader perspective than implementation alone, taking responsibility for the quality, reliability, and long-term sustainability of the systems I work on.
+Most of my work goes into commercial products in e-commerce, online education, and internal tooling. I stay involved from early scoping through deployment and ongoing maintenance. When you're the one still supporting a codebase a year after launch, you quickly learn to favor plain, readable code and straightforward architecture over clever abstractions.
 
-My work spans the full software development lifecycle, from understanding business requirements and shaping technical direction to delivering production-ready solutions and maintaining them in real-world environments.
-
-I value thoughtful engineering, clear architectural decisions, maintainable code, and solutions that address actual problems rather than introduce unnecessary complexity. I believe good software is not simply software that works today, but software that remains dependable, adaptable, and maintainable as requirements and systems evolve.
-
-I work primarily across commercial projects in e-commerce, education, and software infrastructure, collaborating on solutions where technical quality, practical execution, and long-term reliability matter.
-
-**My approach is simple: take ownership, think beyond the immediate task, and build software with purpose.**
+If you're building something serious and care about how it holds up over time, feel free to reach out.
 
 <br />
 
-<!-- Areas of Focus -->
+<!-- What I Work On -->
 <p align="center">
-  <img src="./assets/divider-domains.svg" width="100%" alt="Areas of Focus" />
+  <img src="./assets/divider-work.svg" width="100%" alt="What I Work On" />
 </p>
 
-- **Full-Stack Web Engineering:** Designing and delivering complete web applications end to end, from backend services and data layers to clean, responsive user interfaces.
-- **E-Commerce & Digital Platforms:** Building dependable commercial platforms, educational products, and customer-facing systems designed to grow alongside evolving business needs.
-- **Backend & System Architecture:** Structuring maintainable codebases, clear domain boundaries, and reliable APIs with an emphasis on clarity and long-term sustainability.
-- **Infrastructure & Production Delivery:** Managing production environments, containerized deployments, automated release workflows, and reliable day-to-day operations.
-- **Web Performance & Discoverability:** Ensuring web platforms remain fast, accessible, and well-structured for search engines and modern AI discovery.
+- **Full-stack web apps:** Building both the server side and the user interface so the whole product moves as one piece.
+- **E-commerce & education platforms:** Commercial storefronts, course platforms, and customer portals built for everyday real-world use.
+- **Backend & data design:** APIs, databases, and background workflows structured to stay easy to reason about as requirements change.
+- **Deployment & operations:** Setting up servers, containers, and automated release pipelines so updates go out cleanly.
+- **Web performance & search:** Fast load times, clean site structure, and solid technical foundations for search engines and AI crawlers.
 
 <br />
 
-<!-- Technologies & Tools -->
+<!-- Stack and Tools -->
 <p align="center">
-  <img src="./assets/divider-stack.svg" width="100%" alt="Technologies and Tools" />
+  <img src="./assets/divider-stack.svg" width="100%" alt="Stack and Tools" />
 </p>
 
 <table align="center" width="100%">

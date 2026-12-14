@@ -1,7 +1,7 @@
 <!-- Bespoke Editorial Header -->
 <p align="center">
   <a href="https://vandavision.ir">
-    <img src="./assets/header.svg" width="100%" alt="VandaVision - Full-Stack & Infrastructure Engineer" />
+    <img src="./assets/header.svg" width="100%" alt="VandaVision - Senior Full-Stack Engineer (Backend & Infrastructure)" />
   </a>
 </p>
 
@@ -18,26 +18,39 @@
   </a>
 </p>
 
-I design, build, and operate production web systems end to end — from PostgreSQL data modeling, concurrency-safe Django services, and asynchronous workers to TypeScript/Next.js interfaces and self-hosted Linux infrastructure.
+I architect, build, and operate web systems end to end — from PostgreSQL data modeling, concurrency-safe Django services, and asynchronous workers to strict TypeScript/Next.js frontends and self-hosted Ubuntu infrastructure.
 
-Most of my commercial work lives in private client repositories covering e-commerce, education platforms, and deployment automation. This profile outlines my architecture standards, core stack, and active engineering focus.
+Most of my commercial work runs in private client repositories covering e-commerce, educational platforms, and deployment automation. Rather than listing surface-level tools, the notes below summarize the concrete engineering patterns, architectural trade-offs, and operational standards I apply in production.
 
 <br />
 
-<!-- Engineering Approach -->
+<!-- Production Architecture & Patterns -->
 <p align="center">
-  <img src="./assets/divider-approach.svg" width="100%" alt="Engineering Approach" />
+  <img src="./assets/divider-patterns.svg" width="100%" alt="Production Architecture and Patterns" />
 </p>
 
-- **Backend & Data Integrity:** Relational schema design in PostgreSQL, atomic transactions, race-condition auditing, zero-downtime migrations, and idempotent Celery background pipelines.
-- **Web Architecture & Discoverability:** Modular React, Next.js, and Vite frontends with strict TypeScript, consistent dark/light theming, Core Web Vitals optimization, and automated SEO, AEO, and GEO asset pipelines.
-- **Infrastructure & Delivery:** Reproducible Docker Compose stacks on Ubuntu LTS, tuned Nginx reverse proxies, automated Certbot TLS, Cloudflare edge routing, and GitHub Actions CI/CD.
+- **Concurrency & Transactional Integrity:** Preventing stock-reservation and checkout race conditions with `transaction.atomic()`, pessimistic row locking (`select_for_update()`), atomic `F()` expressions, and database-level unique and check constraints rather than relying on application-side checks.
+- **Reliable Asynchronous Execution:** Dispatching Celery background tasks strictly inside `transaction.on_commit()` hooks so workers never read uncommitted state, paired with idempotency keys and bounded exponential backoff retries.
+- **Zero-Downtime Schema Migrations:** Rolling out PostgreSQL schema changes through expand/contract phases (nullable or `db_default` columns, concurrent index creation, and `NOT VALID` foreign keys validated post-deploy) to avoid `ACCESS EXCLUSIVE` table locks under live traffic.
+- **Frontend & Search Pipelines:** Enforcing strict TypeScript contracts, predictable SSR/ISR rendering boundaries in Next.js and React without hydration drift, Core Web Vitals budgets, and automated CI generation of `robots.txt`, `sitemap.xml`, JSON-LD schema, and `llms.txt`.
+- **Self-Hosted Infrastructure & Reproducibility:** Running isolated Docker Compose stacks on Ubuntu LTS behind Nginx reverse proxies with container health checks, graceful worker shutdowns, automated Certbot TLS, Cloudflare edge routing, and **Prod-Kit** (a modular PowerShell scaffolding suite eliminating environment drift).
 
 <br />
 
-<!-- Production Stack -->
+<!-- Engineering Ownership & Standards -->
 <p align="center">
-  <img src="./assets/divider-stack.svg" width="100%" alt="Production Stack" />
+  <img src="./assets/divider-ownership.svg" width="100%" alt="Engineering Ownership and Standards" />
+</p>
+
+- **Architectural Trade-offs:** Defaulting to a **Modular Monolith** with strict domain boundaries over premature microservices when transactional consistency, low operational overhead, and fast iteration outweigh independent service scaling.
+- **Security & Technical Debt Audits:** Auditing existing Django and DRF codebases to close authorization gaps, eliminate N+1 query bottlenecks, enforce migration safety, and refactor tightly coupled modules into testable SOLID components.
+- **Delivery Standards & Handoff:** Establishing repeatable CI/CD pipelines, deterministic server provisioning scripts, and clear operational runbooks across client deliveries and internal repositories.
+
+<br />
+
+<!-- Core Production Stack -->
+<p align="center">
+  <img src="./assets/divider-stack.svg" width="100%" alt="Core Production Stack" />
 </p>
 
 <table align="center" width="100%">
@@ -73,28 +86,7 @@ Most of my commercial work lives in private client repositories covering e-comme
       <img src="https://img.shields.io/badge/Vercel-191015?style=flat-square&logo=vercel&logoColor=F87171" alt="Vercel" />
     </td>
   </tr>
-  <tr>
-    <td width="26%"><b>Automation &amp; Tooling</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PowerShell-191015?style=flat-square" alt="PowerShell" />
-      <img src="https://img.shields.io/badge/Git-191015?style=flat-square&logo=git&logoColor=F87171" alt="Git" />
-      <img src="https://img.shields.io/badge/Certbot-191015?style=flat-square&logo=letsencrypt&logoColor=F87171" alt="Certbot" />
-      <img src="https://img.shields.io/badge/OpenSCAD-191015?style=flat-square&logo=openscad&logoColor=F87171" alt="OpenSCAD" />
-    </td>
-  </tr>
 </table>
-
-<br />
-
-<!-- Current Focus -->
-<p align="center">
-  <img src="./assets/divider-focus.svg" width="100%" alt="Current Focus" />
-</p>
-
-- **Backend hardening:** Auditing production Django services for security boundaries, migration safety, and concurrency edge cases.
-- **Deployment automation:** Expanding **Prod-Kit**, a modular PowerShell scaffolding suite for standardized Django, frontend, Nginx, and Docker Compose delivery.
-- **Search & AI discoverability:** Automating `robots.txt`, `sitemap.xml`, structured schema, and `llms.txt` generation inside frontend CI/CD pipelines.
-- **Hardware lab:** Designing parametric mechanical enclosures and fixtures in **OpenSCAD** for 3D fabrication.
 
 <br />
 

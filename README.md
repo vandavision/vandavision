@@ -18,30 +18,27 @@
   </a>
 </p>
 
-I'm Parsa (`@vandavision`), a full-stack engineer working across backend systems, web applications, and production infrastructure.
+I'm Parsa (`@vandavision`), a senior full-stack engineer focused on backend systems, web applications, and production infrastructure.
 
-Most of my work goes into commercial products in e-commerce, online education, and internal tooling. I stay involved from early scoping through deployment and ongoing maintenance. When you're the one still supporting a codebase a year after launch, you quickly learn to favor plain, readable code and straightforward architecture over clever abstractions.
-
-If you're building something serious and care about how it holds up over time, feel free to reach out.
+Most of my work is in **ERP/CRM, e-commerce, education platforms, and custom business software**. I stay with a system from architecture through deployment and maintenance, so I prioritize simple, readable codebases that hold up as requirements grow.
 
 <br />
 
-<!-- What I Work On -->
+<!-- Domains -->
 <p align="center">
-  <img src="./assets/divider-work.svg" width="100%" alt="What I Work On" />
+  <img src="./assets/divider-work.svg" width="100%" alt="Domains" />
 </p>
 
-- **Full-stack web apps:** Building both the server side and the user interface so the whole product moves as one piece.
-- **E-commerce & education platforms:** Commercial storefronts, course platforms, and customer portals built for everyday real-world use.
-- **Backend & data design:** APIs, databases, and background workflows structured to stay easy to reason about as requirements change.
-- **Deployment & operations:** Setting up servers, containers, and automated release pipelines so updates go out cleanly.
-- **Web performance & search:** Fast load times, clean site structure, and solid technical foundations for search engines and AI crawlers.
+- **ERP, CRM & Business Systems:** Custom internal software, operational workflows, reporting, and management portals.
+- **E-Commerce & EdTech:** Commercial storefronts, course platforms, and customer-facing web products.
+- **Backend & Web Engineering:** End-to-end delivery across APIs, databases, background jobs, and modern frontends.
+- **Infrastructure & Operations:** Linux server stacks, Docker deployments, release automation, and web performance.
 
 <br />
 
-<!-- Stack and Tools -->
+<!-- Tech Stack -->
 <p align="center">
-  <img src="./assets/divider-stack.svg" width="100%" alt="Stack and Tools" />
+  <img src="./assets/divider-stack.svg" width="100%" alt="Tech Stack" />
 </p>
 
 <table align="center" width="100%">

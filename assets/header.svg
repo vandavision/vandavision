@@ -70,16 +70,16 @@
     <text x="0" y="0" fill="#F87171" font-family="'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.1">@vandavision  •  vandavision.ir</text>
     <text x="0" y="40" fill="url(#hdr-title)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.3">VandaVision</text>
     <text x="0" y="68" fill="#E4D8DC" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Senior Full-Stack Engineer</text>
-    <text x="0" y="92" fill="#A8949B" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13">Backend Systems  •  Web Applications  •  Production Infrastructure</text>
+    <text x="0" y="92" fill="#A8949B" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13">ERP &amp; CRM  •  E-Commerce  •  Web Platforms  •  Infrastructure</text>
   </g>
 
-  <g transform="translate(656, 38)">
-    <rect x="0" y="0" width="188" height="28" rx="14" fill="#191015" stroke="#331A22" stroke-width="1" />
+  <g transform="translate(648, 38)">
+    <rect x="0" y="0" width="196" height="28" rx="14" fill="#191015" stroke="#331A22" stroke-width="1" />
     <circle cx="15" cy="14" r="3.5" fill="#EF4444" />
     <text x="27" y="18" fill="#E4D8DC" font-family="'Fira Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">BACKEND · WEB · INFRA</text>
   </g>
 
   <line x1="36" y1="170" x2="844" y2="170" stroke="#241218" stroke-width="1" />
 
-  <text x="36" y="198" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="0.3">Python  •  Django  •  PostgreSQL  •  TypeScript  •  React  •  Next.js  •  Docker  •  Nginx</text>
+  <text x="36" y="198" fill="#A8949B" font-family="'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="0.3">Python  •  Django  •  PostgreSQL  •  Redis  •  TypeScript  •  React  •  Next.js  •  Docker  •  Nginx</text>
 </svg>
